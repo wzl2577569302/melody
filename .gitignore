@@ -1,0 +1,106 @@
+# ===== Flutter / Dart =====
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+**/doc/api/
+flutter_*.png
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Android
+.gradle/
+**/android/local.properties
+**/android/key.properties
+**/android/**/gradle-wrapper.jar
+*.jks
+*.keystore
+
+# iOS / macOS
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*.xcworkspace
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# Windows (Flutter)
+**/windows/**/flutter/generated_plugin_registrant.cc
+**/windows/**/flutter/generated_plugin_registrant.h
+**/windows/**/*.sln
+**/windows/**/*.vcxproj
+**/windows/**/.vs
+**/windows/**/x64/
+**/windows/**/x86/
+
+# ===== Go =====
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+go.work
+go.work.sum
+
+# ===== Runtime / local data (music MVP) =====
+*.db
+melody_playlists.db
+melody_player_state.json
+melody_agent_config.json
+
+# ===== OS / editor =====
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+
+# ===== Secrets hardening (defense-in-depth, 防马维斯全选上传) =====
+.env
+.env.*
+*.env
+*.env.*
+*.key
+*.key.json
+*-key.json
+*.pem
+*.p12
+*.pfx
+*.pfx.*
+*.der
+*.keystore
+*.jks
+secrets*
+secret*.json
+credentials*
+credential*.json
+service-account*.json
+*.token
+id_rsa*
+id_dsa*
+id_ecdsa*
+.id_token
+.netrc
+.npmrc
+
+# ===== Local agent memory (私有 scratch, 非源码) =====
+.workbuddy/
+
+# ===== Android / Flutter signing (钥匙/签名文件绝不入库) =====
+**/android/**/key.properties
+**/android/**/*.jks
+**/android/**/*.keystore
+*.jks
+*.keystore
+
+# 本地运行配置（含密钥，绝不入库）
+server/config.yaml

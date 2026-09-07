@@ -1,0 +1,39 @@
+server:
+  addr: ":8080"
+  token: "YOUR_LOCAL_TOKEN"
+
+provider:
+  active: "zhipu"                   # 当前 provider（可改为 agnes / ollama / openai_compat / zhipu / 自建）
+  fallback: "ollama"                # 路由目标（MVP 默认不启用路由）
+  route_simple_to_local: false      # true 时简单意图走本地（护隐私/省成本）
+
+providers:
+  agnes:
+    type: "openai_compat"
+    base_url: "https://api.agnes-ai.cn/v1"
+    api_key: "YOUR_API_KEY"
+    model: "agnes-2.0-flash"
+    stream: true
+  ollama:
+    type: "ollama"
+    base_url: "http://localhost:11434"
+    model: "qwen2.5:7b"              # 将来 2×4090 工作站
+    stream: true
+  openai_compat:                     # GPT/通义/文心 等任意 OpenAI 兼容
+    type: "openai_compat"
+    base_url: "https://api.openai.com/v1"
+    api_key: "YOUR_API_KEY"
+    model: "gpt-4o-mini"
+    stream: true
+  zhipu:                             # 智谱 GLM（OpenAI 兼容，glm-4-flash 免费）
+    type: "openai_compat"
+    base_url: "https://open.bigmodel.cn/api/paas/v4"
+    api_key: "YOUR_API_KEY"
+    model: "glm-4-flash"
+    stream: true
+
+tools:
+  enabled: ["query_library", "create_playlist", "recommend", "analyze_pref"]
+
+library:
+  db_path: "./data/library.db"

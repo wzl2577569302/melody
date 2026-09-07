@@ -1,0 +1,27 @@
+modules:
+  # 顶层 Tab 精简为 2 个：我的 / AI管家
+  # 曲库/歌单/搜索/收藏/设置/关于已融合到"我的"页面下作为子功能入口
+  # player 模块不再作为 Tab，通过点击嵌入式 MiniPlayer 进入全屏播放页
+  - id: mine
+    enabled: true
+    order: 1
+  - id: ai_butler
+    enabled: true
+    order: 2
+
+  # 以下模块不作为 Tab 启用，但其页面类仍可被"我的"页面内跳转使用
+  - id: library
+    enabled: false
+    order: 99
+  - id: player
+    enabled: false
+    order: 99
+  - id: playlist
+    enabled: false
+    order: 99
+  - id: search
+    enabled: false
+    order: 99
+  - id: settings
+    enabled: false
+    order: 99
